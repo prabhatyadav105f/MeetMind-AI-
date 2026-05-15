@@ -1,0 +1,41 @@
+# ── Audio / Video acquisition ────────────────────────────────────────────────
+yt-dlp
+pydub
+ffmpeg-python
+
+# ── Speech-to-Text (Whisper) ────────────────────────────────────────────────
+openai-whisper
+torch
+torchaudio
+
+# ── Translation ─────────────────────────────────────────────────────────────
+deep-translator
+
+# ── LangChain + OpenAI ──────────────────────────────────────────────────────
+langchain
+langchain-core
+langchain-community
+langchain-openai
+openai
+
+# ── RAG Pipeline ────────────────────────────────────────────────────────────
+chromadb
+sentence-transformers
+langchain-huggingface
+huggingface-hub
+tiktoken
+
+# ── Streamlit UI ────────────────────────────────────────────────────────────
+streamlit
+streamlit-extras
+watchdog
+
+# ── PDF Export ──────────────────────────────────────────────────────────────
+reportlab
+fpdf2
+
+# ── Utilities ───────────────────────────────────────────────────────────────
+python-dotenv
+numpy
+tqdm
+requests
