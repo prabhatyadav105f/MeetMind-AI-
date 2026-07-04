@@ -3,6 +3,10 @@ streamlit>=1.45.0
 # Environment variables
 python-dotenv>=1.0.1
 
+# Vector Database
+chromadb>=0.5.5
+langchain-chroma>=0.2.0
+
 # OpenAI
 openai>=1.40.0
 
